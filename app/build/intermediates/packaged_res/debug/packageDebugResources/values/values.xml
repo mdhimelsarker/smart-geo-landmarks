@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_light">#F8FAFC</color>
+    <color name="black">#000000</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="primary">#1A365D</color>
+    <color name="primary_dark">#0F2942</color>
+    <color name="primary_light">#2B4C7E</color>
+    <color name="score_high">#16A34A</color>
+    <color name="score_low">#DC2626</color>
+    <color name="score_medium">#EA580C</color>
+    <color name="secondary">#0D9488</color>
+    <color name="secondary_light">#14B8A6</color>
+    <color name="status_completed">#2563EB</color>
+    <color name="status_offline">#E11D48</color>
+    <color name="status_online">#16A34A</color>
+    <color name="status_pending">#D97706</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_new_landmark">Add New Landmark</string>
+    <string name="app_name">Smart Geo-Tagged Landmarks</string>
+    <string name="completed_visits">Completed Visits</string>
+    <string name="delete_landmark">Delete</string>
+    <string name="filter_min_score">Min Score: %1$.1f</string>
+    <string name="landmark_id_hint">Enter Landmark ID to restore...</string>
+    <string name="landmark_title">Landmark Title</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="manage_landmarks">Landmark Management</string>
+    <string name="my_location">My Location</string>
+    <string name="no_landmarks">No landmarks found</string>
+    <string name="no_visits">No visit history recorded yet</string>
+    <string name="offline_mode">Offline - Visits queued for auto-sync</string>
+    <string name="online_mode">Online - Sync Active</string>
+    <string name="osm_attribution">© OpenStreetMap contributors</string>
+    <string name="pending_visits">Pending Visits</string>
+    <string name="restore_landmark">Restore</string>
+    <string name="search_hint">Search landmarks by title...</string>
+    <string name="select_image">Select Image (Optional, max 2MB)</string>
+    <string name="sort_by">Sort By</string>
+    <string name="sort_highest_score">Highest Score</string>
+    <string name="sort_lowest_score">Lowest Score</string>
+    <string name="status_done_label">Completed</string>
+    <string name="status_failed_label">Failed</string>
+    <string name="status_pending_label">Pending (Polling...)</string>
+    <string name="submit_landmark">Create Landmark</string>
+    <string name="tab_activity">Activity</string>
+    <string name="tab_add_view">Add/View</string>
+    <string name="tab_landmarks">Landmarks</string>
+    <string name="tab_map">Map</string>
+    <string name="use_gps_location">Use Current GPS Location</string>
+    <string name="visit_history">Visit History</string>
+    <string name="visit_landmark">Visit Landmark</string>
+    <style name="Theme.SmartGeoTaggedLandmarks" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <item name="android:windowBackground">@color/background_light</item>
+    </style>
+</resources>

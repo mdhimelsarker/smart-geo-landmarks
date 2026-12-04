@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.smartlandmarks.app-mergeDebugResources-59:/layout/activity_main.xml",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-mergeDebugResources-59:/layout/fragment_activity.xml",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_activity.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-mergeDebugResources-59:/layout/fragment_map.xml",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-mergeDebugResources-59:/layout/item_visit.xml",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/item_visit.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-mergeDebugResources-59:/layout/fragment_add_view.xml",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_add_view.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-mergeDebugResources-59:/layout/item_landmark.xml",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/item_landmark.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-mergeDebugResources-59:/layout/fragment_landmarks.xml",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_landmarks.xml"
+    }
+]

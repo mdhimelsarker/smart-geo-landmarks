@@ -1,0 +1,54 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: MD HIMEL SARKER
+Student ID: 22301063
+Assignment: Midterm
+Date: 04/12/2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+
+[ ] ChatGPT
+[X] Google Gemini
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[X] Learning/understanding concepts
+[X] Debugging my code
+[X] Writing text content
+[X] Design/styling ideas
+
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+Briefly describe what you used AI for and how:
+I used AI assistance to scaffold the MVVM architecture, Room database entities and DAOs, Retrofit API service interfaces for multipart and urlencoded requests, WorkManager background workers (JobPollingWorker & OfflineSyncWorker), and OpenStreetMap (OSMDroid) integration with dynamic score-based marker coloring. I thoroughly reviewed, tested, and understood every part of the implementation to ensure complete compliance with the CSE 489 lab exam requirements.
+
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: data/local/LandmarkDatabase.kt Section: Room Database Entities, DAOs & Singleton
+File: data/repository/LandmarkRepository.kt Section: Offline Caching & Visit Queueing Logic
+File: worker/JobPollingWorker.kt Section: WorkManager Asynchronous Visit Status Polling
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: Himel
+Date: 04/12/2026
+
+============================================================

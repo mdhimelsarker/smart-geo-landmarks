@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/xml_file_paths.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/layout_item_landmark.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/item_landmark.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/layout_item_visit.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/item_visit.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/layout_activity_main.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/layout_fragment_activity.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_activity.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/layout_fragment_map.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_my_location.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_my_location.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_activity.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_activity.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/layout_fragment_add_view.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_add_view.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/xml_network_security_config.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_add.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_search.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_restore.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_restore.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_map.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/xml_backup_rules.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_delete.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_landmarks.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_landmarks.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/layout_fragment_landmarks.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/layout/fragment_landmarks.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_bg_score_badge.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/bg_score_badge.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-60:/drawable_ic_sort.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-62:/drawable/ic_sort.xml"
+    }
+]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_map"
+        android:icon="@drawable/ic_map"
+        android:title="@string/tab_map" />
+    <item
+        android:id="@+id/navigation_landmarks"
+        android:icon="@drawable/ic_landmarks"
+        android:title="@string/tab_landmarks" />
+    <item
+        android:id="@+id/navigation_activity"
+        android:icon="@drawable/ic_activity"
+        android:title="@string/tab_activity" />
+    <item
+        android:id="@+id/navigation_add_view"
+        android:icon="@drawable/ic_add"
+        android:title="@string/tab_add_view" />
+</menu>

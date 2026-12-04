@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Geo-Tagged Landmarks</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_map">Map</string>
+    <string name="tab_landmarks">Landmarks</string>
+    <string name="tab_activity">Activity</string>
+    <string name="tab_add_view">Add/View</string>
+
+    <!-- Map Screen -->
+    <string name="my_location">My Location</string>
+    <string name="osm_attribution">© OpenStreetMap contributors</string>
+    <string name="visit_landmark">Visit Landmark</string>
+
+    <!-- Landmarks Screen -->
+    <string name="search_hint">Search landmarks by title...</string>
+    <string name="sort_by">Sort By</string>
+    <string name="sort_highest_score">Highest Score</string>
+    <string name="sort_lowest_score">Lowest Score</string>
+    <string name="filter_min_score">Min Score: %1$.1f</string>
+    <string name="no_landmarks">No landmarks found</string>
+
+    <!-- Activity Screen -->
+    <string name="visit_history">Visit History</string>
+    <string name="no_visits">No visit history recorded yet</string>
+    <string name="pending_visits">Pending Visits</string>
+    <string name="completed_visits">Completed Visits</string>
+    <string name="status_pending_label">Pending (Polling...)</string>
+    <string name="status_done_label">Completed</string>
+    <string name="status_failed_label">Failed</string>
+
+    <!-- Add/View Screen -->
+    <string name="add_new_landmark">Add New Landmark</string>
+    <string name="landmark_title">Landmark Title</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="select_image">Select Image (Optional, max 2MB)</string>
+    <string name="use_gps_location">Use Current GPS Location</string>
+    <string name="submit_landmark">Create Landmark</string>
+    <string name="manage_landmarks">Landmark Management</string>
+    <string name="delete_landmark">Delete</string>
+    <string name="restore_landmark">Restore</string>
+    <string name="landmark_id_hint">Enter Landmark ID to restore...</string>
+
+    <!-- Offline Status -->
+    <string name="online_mode">Online - Sync Active</string>
+    <string name="offline_mode">Offline - Visits queued for auto-sync</string>
+</resources>
