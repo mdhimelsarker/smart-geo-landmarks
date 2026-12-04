@@ -24,8 +24,6 @@ FEATURES IMPLEMENTED
 ======================================================================
 API USAGE
 ======================================================================
-- Base URL: https://labs.anontech.info/cse489/exm3/
-- API Key: 22301063 (included in every request)
 - Endpoints integrated:
   - GET api.php?action=get_landmarks
   - POST api.php?action=visit_landmark
